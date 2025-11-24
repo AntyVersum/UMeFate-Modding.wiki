@@ -21,6 +21,7 @@
 * header
 * info
 * text
+* sessionTime
 
 #### Spacing
 * padding
@@ -65,6 +66,7 @@ If in the layout file the component is used on the element prefab, its value "is
 * slider
 * inputField
 * textArea - Set text auto resizing and its margins.
+* sessionTime
 * dropDown
 
 #### Other components
@@ -77,25 +79,26 @@ If in the layout file the component is used on the element prefab, its value "is
 WIP
 ***
 
-| Prefab Components \ Prefabs Elements | canvas | panel | eventsTrigger | panelVerticalLayout | panelHorizontalLayout | panelGridLayout | scrollView | scrollViewContent | header | info | padding | spaceFiller | simpleButton | buttonIcon | buttonToggleGroup | buttonToggle | slider | inputField | text | dropDown |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **comment(x)** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **eventsTrigger** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **overlayLayers** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **categories** | x | x | **X** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **verticalLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **horizontalLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **gridLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **localisation** |  |  |  |  |  |  |  |  | x | x |  |  | x | x |  | x | x | x | x | x |
-| **displayData** |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  | x |  |  |  |  |
-| **simpleButton** |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |  |  |  |  |
-| **buttonIcon** |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |  |  |  |
-| **buttonToggleGroup** |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |  |  |
-| **slider** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |
-| **inputField** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |
-| **rectTransform** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **layoutElement** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **scrollRect** |  |  |  |  |  |  |  |  | x | x |  |  | x |  |  |  |  | x | x |  |
-| **textArea** |  |  |  |  |  |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **dropDown** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |
+| Prefab Components \ Prefabs Elements | canvas | panel | eventsTrigger | panelVerticalLayout | panelHorizontalLayout | panelGridLayout | scrollView | scrollViewContent | header | info | sessionTime | padding | spaceFiller | simpleButton | buttonIcon | buttonToggleGroup | buttonToggle | slider | inputField | text | dropDown |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **comment(x)** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| **eventsTrigger** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| **overlayLayers** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **categories** | x | x | **X** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| **verticalLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **horizontalLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **gridLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **localisation** |  |  |  |  |  |  |  |  | x | x | x |  |  | x | x |  | x | x | x | x | x |
+| **displayData** |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  | x |  |  |  |  |  |
+| **simpleButton** |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |  |  |  |  |
+| **buttonIcon** |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |  |  |  |
+| **buttonToggleGroup** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |  |  |
+| **slider** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |
+| **inputField** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |
+| **rectTransform** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| **layoutElement** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| **scrollRect** |  |  |  |  |  |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **textArea** |  |  |  |  |  |  |  |  | x | x | x |  |  | x |  |  |  |  | x | x |  |
+| **sessionTime** |  |  |  |  |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **dropDown** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |
 
