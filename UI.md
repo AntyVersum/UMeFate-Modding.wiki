@@ -62,13 +62,13 @@
 * buttonToggleGroup
 * slider
 * inputField
-* textArea
+* textArea - Set text auto resizing and its margins.
 * dropDown
 
 #### Other components
-* rectTransform
-* layoutElement
-* scrollRect
+* rectTransform - Should be used rarely. In some cases can allow adjust layout. But in most cases is defined on the engine side.
+* layoutElement - If component exists on elmenent prefab, it overrides defualt values. Otherwise new component is added.
+* scrollRect - Defines scroll bar, Sets if it should be horizontal, or vertical.
 
 ### Prefabs Components - Elements Matrix Table
 ***
@@ -91,9 +91,9 @@ WIP
 | **buttonToggleGroup** |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |  |  |
 | **slider** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |
 | **inputField** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |
-| **rectTransform** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| **layoutElement** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| **scrollRect** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| **textArea** |  |  |  |  |  |  |  | x | x |  |  | x |  |  |  |  |  | x | x |  |
-| **dropDown** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| **rectTransform** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| **layoutElement** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| **scrollRect** |  |  |  |  |  |  |  |  | x | x |  |  | x |  |  |  |  | x | x |  |
+| **textArea** |  |  |  |  |  |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **dropDown** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |
 
