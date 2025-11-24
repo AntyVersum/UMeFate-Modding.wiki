@@ -54,10 +54,10 @@
 
 #### Display elements
 * localisation - Set the base text field if applicable and adds the tooltip description. Also supports languages changes.
-* displayData
+* displayData - Defines if and what icon should be used.
 
-#### Interactive elements
-* simpleButton
+#### Interactive components
+* simpleButton - WIP.
 * buttonIcon
 * buttonToggleGroup
 * slider
@@ -65,7 +65,7 @@
 * textArea
 * dropDown
 
-#### Other elements
+#### Other components
 * rectTransform
 * layoutElement
 * scrollRect
@@ -86,11 +86,11 @@ WIP
 | **gridLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | **localisation** |  |  |  |  |  |  |  |  | x | x |  |  | x | x |  | x | x | x | x | x |
 | **displayData** |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  | x |  |  |  |  |
-| **simpleButton** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| **buttonIcon** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| **buttonToggleGroup** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| **slider** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| **inputField** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| **simpleButton** |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |  |  |  |  |
+| **buttonIcon** |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |  |  |  |
+| **buttonToggleGroup** |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |  |  |
+| **slider** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |  |
+| **inputField** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |  |  |
 | **rectTransform** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **layoutElement** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **scrollRect** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
