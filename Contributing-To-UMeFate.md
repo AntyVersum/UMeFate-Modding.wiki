@@ -1,6 +1,6 @@
 # Contributing UMeFate
 
-## Definition
+## Definitions
 
 Further refered UMeFate is a game product of AntyVersum.
 
