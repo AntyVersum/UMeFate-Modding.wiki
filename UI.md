@@ -99,6 +99,6 @@ WIP
 | **layoutElement** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
 | **scrollRect** |  |  |  |  |  |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | **textArea** |  |  |  |  |  |  |  |  | x | x | x |  |  | x |  |  |  |  | x | x |  |
-| **sessionTime** |  |  |  |  |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **sessionTime** |  |  |  |  |  |  |  |  |  |  | x |  |  |  |  |  |  |  |  |  |  |
 | **dropDown** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | x |
 
