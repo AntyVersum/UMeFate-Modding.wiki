@@ -109,9 +109,6 @@ WIP
 | **eventsTrigger** | x | x | x | x | x |
 | **categories** | x | x | x | x | x | x |
 | **localisation** | x | x | x |  |  |
-| **displayData** |  |  |  |  |  |
-| **simpleButton** |  |  |  |  |  |
-| **buttonIcon** |  |  |  |  |  |
 | **rectTransform** | x | x | x | x | x |
 | **layoutElement** | x | x | x | x | x |
 | **textArea** | x | x | x |  |  |
