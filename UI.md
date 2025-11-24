@@ -38,6 +38,9 @@
 ### Prefab Components
 ***
 
+#### General
+* commnet(x) - The comment may contain any string. It has no functionality, besides only for an information purpose. The (x) value indicates, that there may be multiple comments in one prefab. But must names must be differn. For an example comment1, commment2 etc.
+
 #### Events
 * eventsTrigger
 * overlayLayers
@@ -73,7 +76,7 @@ WIP
 
 | Prefab Components \ Prefabs Elements | canvas | panel | eventsTrigger | panelVerticalLayout | panelHorizontalLayout | panelGridLayout | scrollView | scrollViewContent | header | info | padding | spaceFiller | simpleButton | buttonIcon | buttonToggleGroup | buttonToggle | slider | inputField | text | dropDown |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **comment** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| **comment(x)** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
 | **eventsTrigger** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **overlayLayers** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **categories** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
