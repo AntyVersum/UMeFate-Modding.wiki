@@ -50,10 +50,12 @@ Certain mechanics are strictly executed on the engine side. Not everything happe
 * eventId
 * value
 
-### Agents
+### Agents (To Engine)
 
 * umefate.engineIO.toEngineEvents.playerControlledAgentCount
 * umefate.engineIO.toEngineEvents.playerControlledAgents
+
+### Agents (From Engine)
 
 * umefate.engineIO.fromEngineEvents.playerControlledAgentsCount
 * umefate.engineIO.fromEngineEvents.SetPlayerControlledAgentList
@@ -62,6 +64,7 @@ Certain mechanics are strictly executed on the engine side. Not everything happe
 * umefate.engineIO.fromEngineEvents.humanPlayersCount
 * umefate.engineIO.fromEngineEvents.CreateAgentTemplate
 
+### Agents sharedAgentsDataStore (From / To Engine)
 
 * umefate.engineIO.sharedAgentsDataStore.agentsMap
 * umefate.engineIO.sharedAgentsDataStore.agentsToSpawnIDs
@@ -69,16 +72,16 @@ Certain mechanics are strictly executed on the engine side. Not everything happe
 * umefate.engineIO.sharedAgentsDataStore.agentsPositionChangedIDs
 * umefate.engineIO.sharedAgentsDataStore.agentStateChangedIDs
 
-### Events
+### Events (From Engine)
 
 * umefate.engineIO.fromEngineEvents.CallPredefinedEventWithValue
 
-### Utility
+### Utility (From Engine)
 
 * umefate.engineIO.fromEngineUtility.frameCount
 * umefate.engineIO.fromEngineUtility.subFrameCount
 
-### Core
+### Core (From Engine)
 
 * umefate.engineIO.fromEngineUpdateLoopEvents.Update
 
@@ -95,18 +98,17 @@ Certain mechanics are strictly executed on the engine side. Not everything happe
 * umefate.engineIO.fromEngineUpdateLoopEvents.LaunchingMapEditor
 * umefate.engineIO.fromEngineUpdateLoopEvents.LaunchingPlayMode
 
-### PlayerStates
+### PlayerStates (From Engine)
 
 * umefate.engineIO.fromEnginePlayerStatesEvents.SetCameraMode
 
-### UI
+### UI (From Engine)
 
 * umefate.engineIO.fromEngineUiEvents.RegisterUiElementsInit
 * umefate.engineIO.fromEngineUiEvents.RegisterUiElement
 * umefate.engineIO.fromEngineUiEvents.RegisterUiElementsComplete
 * umefate.engineIO.fromEngineUiEvents.SetUiEvent
 * umefate.engineIO.fromEngineUiEvents.SetUiStringEvent
-
 
 * umefate.engineIO.fromEngineUiEvents.PointerOverUIStateChanged
 * umefate.engineIO.fromEngineUiEvents.PointerOverUIInstanceIdChanged
@@ -115,6 +117,7 @@ Certain mechanics are strictly executed on the engine side. Not everything happe
 * umefate.engineIO.fromEngineUiEvents.PointerLeftHeldChanged
 * umefate.engineIO.fromEngineUiEvents.PointerRightHeldChanged
 
+### UI (To Engine)
 
 * umefate.engineIO.toEngineUiEvents.hasEvent
 * umefate.engineIO.toEngineUiEvents.setVisibility
@@ -125,6 +128,6 @@ Certain mechanics are strictly executed on the engine side. Not everything happe
 * umefate.engineIO.toEngineUiEvents.setPredefinedNumericValue
 * umefate.engineIO.toEngineUiEvents.setPredefinedStringValue
 
-### FOW
+### FOW (To Engine)
 
 * umefate.engineIO.toEngineFOWEvents.revealArea
