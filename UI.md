@@ -38,6 +38,8 @@
 ### Prefab Components
 ***
 
+If in the layout file the component is used on the element prefab, its value "isEnabled" should be set to "true". Otherwise component is ignored.
+
 #### General
 * commnet(x) - The comment may contain any string. It has no functionality, besides only for an information purpose. The (x) value indicates, that there may be multiple comments in one prefab. But must names must be differn. For an example comment1, commment2 etc.
 
