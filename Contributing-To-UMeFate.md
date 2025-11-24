@@ -32,6 +32,8 @@ If you as a contributor willing to support UMeFate, by requesting your mod, or t
 
 Contribution content must be cleaned up, withouth uneccessery files, or lines of code. 
 
+Contribution must be in plane English language. For an example it is not allowed for any foreign characters, or names.
+
 Contribution must be tested before Pull Request and must not break any other content in UMeFate, for give UMeFate version. Please respect developers and contributors time.
 
 Git branches must be cleanly described. Including information about UMeFate verions, to which contribution was made.
@@ -46,7 +48,7 @@ Your contribution must not abuse others users contributions.
 
 Your contribution must be of the quality. UMeFate may reject your pull request contribution withouth notice, if for an example code doesn't follow consistency, or set standards.
 
-UMeFate may conduct your contribution review process under own discretion at own pace. Meaning, there is no time frame, when, or if contribution will be accepeted. That may be due to limited resouces and the time that UMeFate have dedicated for reviewing process.
+UMeFate may conduct your contribution review process under own discretion at own pace. Meaning, there is no time frame, when, or if contribution will be accepeted. That may be due to limited resouces and the time that UMeFate have dedicated for the reviewing process.
 
 UMeFate may request the proof of the created content. Including even after importing contribution to UMeFate. This may be for an example in the case, if contributed resources are under the dispute of the ownership.
 
