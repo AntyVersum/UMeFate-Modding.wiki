@@ -52,14 +52,16 @@ Certain mechanics are strictly executed on the engine side. Not everything happe
 
 ### Agents
 
-* umefate.engineIO.fromEngineEvents.playerControlledAgentsCount
 * umefate.engineIO.toEngineEvents.playerControlledAgentCount
 * umefate.engineIO.toEngineEvents.playerControlledAgents
+
+* umefate.engineIO.fromEngineEvents.playerControlledAgentsCount
 * umefate.engineIO.fromEngineEvents.SetPlayerControlledAgentList
 * umefate.engineIO.fromEngineEvents.agentsMaxCount
 * umefate.engineIO.fromEngineEvents.absoluteMaxHumanPlayersCount
 * umefate.engineIO.fromEngineEvents.humanPlayersCount
 * umefate.engineIO.fromEngineEvents.CreateAgentTemplate
+
 * umefate.engineIO.sharedAgentsDataStore.agentsMap
 * umefate.engineIO.sharedAgentsDataStore.agentsToSpawnIDs
 * umefate.engineIO.sharedAgentsDataStore.agentsToMoveIDs
