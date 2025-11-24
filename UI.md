@@ -44,7 +44,7 @@
 #### Events
 * eventsTrigger - Allows to reference trigger events, which are responsible for detecting on pointer enter and on pointer exit. This then is used for marking when pointer is over UI.
 * overlayLayers - An overlay categories of UI panel, which can be controlled by lua. For an example opening Menu Options UI overlay panel, which deactivates temporarly other lower layer UIs.
-* categories
+* categories - Custom categories, which can be controlled by lua. Mainly dedicated to be used on panels prefabs. But can be used on other type of prefabs as well, if needed.
 
 #### Layout Groups
 * verticalLayoutGroup
