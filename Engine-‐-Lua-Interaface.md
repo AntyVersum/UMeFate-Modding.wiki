@@ -55,6 +55,7 @@ Certain mechanics are strictly executed on the engine side. Not everything happe
 * umefate.engineIO.toEngineEvents.playerControlledAgentCount
 * umefate.engineIO.toEngineEvents.playerControlledAgents
 
+***
 
 * umefate.engineIO.fromEngineEvents.playerControlledAgentsCount
 * umefate.engineIO.fromEngineEvents.SetPlayerControlledAgentList
