@@ -53,7 +53,7 @@
 * gridLayoutGroup - Allows to override defualt settings of panelGridLayoutelement prefab. 
 
 #### Display elements
-* localisation
+* localisation - Set the base text field if applicable and adds the tooltip description. Also supports languages changes.
 * displayData
 
 #### Interactive elements
@@ -84,7 +84,7 @@ WIP
 | **verticalLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | **horizontalLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | **gridLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **localisation** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| **localisation** |  |  |  |  |  |  |  |  | x | x |  |  | x | x |  | x | x | x | x | x |
 | **displayData** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **simpleButton** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **buttonIcon** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
