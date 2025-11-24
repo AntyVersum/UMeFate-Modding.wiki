@@ -103,21 +103,34 @@ WIP
 
 
 
-| Prefab Components \ Prefabs Elements | header | info | sessionTime | padding | spaceFiller | simpleButton | buttonIcon | buttonToggleGroup | buttonToggle | slider | inputField | text | dropDown |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **comment(x)** | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **eventsTrigger** | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **categories** | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **localisation** | x | x | x |  |  | x | x |  | x | x | x | x | x |
-| **displayData** |  |  |  |  |  | x |  | x |  |  |  |  |  |
-| **simpleButton** |  |  |  |  |  | x |  |  |  |  |  |  |  |
-| **buttonIcon** |  |  |  |  |  |  | x |  |  |  |  |  |  |
-| **buttonToggleGroup** |  |  |  |  |  |  |  | x |  |  |  |  |  |
-| **slider** |  |  |  |  |  |  |  |  |  | x |  |  |  |
-| **inputField** |  |  |  |  |  |  |  |  |  |  | x |  |  |
-| **rectTransform** | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **layoutElement** | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **textArea** | x | x | x |  |  | x |  |  |  |  | x | x |  |
-| **sessionTime** |  |  | x |  |  |  |  |  |  |  |  |  |  |
-| **dropDown** |  |  |  |  |  |  |  |  |  |  |  |  | x |
+| Prefab Components \ Prefabs Elements | header | info | sessionTime | padding | spaceFiller |
+|---|---:|---:|---:|---:|---:|
+| **comment(x)** | x | x | x | x | x |
+| **eventsTrigger** | x | x | x | x | x |
+| **categories** | x | x | x | x | x | x |
+| **localisation** | x | x | x |  |  |
+| **displayData** |  |  |  |  |  |
+| **simpleButton** |  |  |  |  |  |
+| **buttonIcon** |  |  |  |  |  |
+| **rectTransform** | x | x | x | x | x |
+| **layoutElement** | x | x | x | x | x |
+| **textArea** | x | x | x |  |  |
+| **sessionTime** |  |  | x |  |  |
 
+
+| Prefab Components \ Prefabs Elements | simpleButton | buttonIcon | buttonToggleGroup | buttonToggle | slider | inputField | text | dropDown |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **comment(x)** | x | x | x | x | x | x | x | x |
+| **eventsTrigger** | x | x | x | x | x | x | x | x |
+| **categories** | x | x | x | x | x | x | x | x |
+| **localisation**  x | x |  | x | x | x | x | x |
+| **displayData** | x |  | x |  |  |  |  |  |
+| **simpleButton** | x |  |  |  |  |  |  |  |
+| **buttonIcon** |  | x |  |  |  |  |  |  |
+| **buttonToggleGroup** |  |  | x |  |  |  |  |  |
+| **slider** |  |  |  |  | x |  |  |  |
+| **inputField** |  |  |  |  |  | x |  |  |
+| **rectTransform** | x | x | x | x | x | x | x | x |
+| **layoutElement** | x | x | x | x | x | x | x | x |
+| **textArea** | x |  |  |  |  | x | x |  |
+| **dropDown** |  |  |  |  |  |  |  | x |
