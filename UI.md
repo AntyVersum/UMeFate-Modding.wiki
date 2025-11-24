@@ -43,7 +43,7 @@
 
 #### Events
 * eventsTrigger - Allows to reference trigger events, which are responsible for detecting on pointer enter and on pointer exit. This then is used for marking when pointer is over UI.
-* overlayLayers
+* overlayLayers - An overlay categories of UI panel, which can be controlled by lua. For an example opening Menu Options UI overlay panel, which deactivates temporarly other lower layer UIs.
 * categories
 
 #### Layout Groups
@@ -78,7 +78,7 @@ WIP
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **comment(x)** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
 | **eventsTrigger** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **overlayLayers** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| **overlayLayers** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | **categories** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **verticalLayoutGroup** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **horizontalLayoutGroup** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
