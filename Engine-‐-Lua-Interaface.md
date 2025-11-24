@@ -55,8 +55,6 @@ Certain mechanics are strictly executed on the engine side. Not everything happe
 * umefate.engineIO.toEngineEvents.playerControlledAgentCount
 * umefate.engineIO.toEngineEvents.playerControlledAgents
 
-***
-
 * umefate.engineIO.fromEngineEvents.playerControlledAgentsCount
 * umefate.engineIO.fromEngineEvents.SetPlayerControlledAgentList
 * umefate.engineIO.fromEngineEvents.agentsMaxCount
@@ -123,7 +121,6 @@ Certain mechanics are strictly executed on the engine side. Not everything happe
 * umefate.engineIO.toEngineUiEvents.setNumericValue
 * umefate.engineIO.toEngineUiEvents.setBoolValue
 * umefate.engineIO.toEngineUiEvents.setStringValue
-
 
 * umefate.engineIO.toEngineUiEvents.setPredefinedNumericValue
 * umefate.engineIO.toEngineUiEvents.setPredefinedStringValue
