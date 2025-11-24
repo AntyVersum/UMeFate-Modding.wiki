@@ -1,4 +1,4 @@
-Welcome to the UMeFate-Modding wiki!
+Welcome to the UMeFate-Modding wiki! 🤗
 
 
 ## Contributing To UMeFate
