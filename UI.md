@@ -69,7 +69,7 @@ If in the layout file the component is used on the element prefab, its value "is
 
 #### Other components
 * rectTransform - Should be used rarely. In some cases can allow adjust layout. But in most cases is defined on the engine side.
-* layoutElement - If component exists on elmenent prefab, it overrides defualt values. Otherwise new component is added.
+* layoutElement - Defines margines, padding, stretching of the element prefab. If component exists on elmenent prefab, it overrides defualt values. Otherwise new component is added.
 * scrollRect - Defines scroll bar, Sets if it should be horizontal, or vertical.
 
 ### Prefabs Components - Elements Matrix Table
