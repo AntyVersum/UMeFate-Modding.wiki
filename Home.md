@@ -1,5 +1,5 @@
-Welcome to the UMeFate-Modding wiki! 🤗
-
+Welcome to the UMeFate-Modding wiki!
+Our UMes are glad, you have arrived here. 🤗
 
 ## Contributing To UMeFate
 * [Definitions](Contributing-To-UMeFate#Definitions)
