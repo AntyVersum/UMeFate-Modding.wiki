@@ -42,7 +42,7 @@
 * commnet(x) - The comment may contain any string. It has no functionality, besides only for an information purpose. The (x) value indicates, that there may be multiple comments in one prefab. But must names must be differn. For an example comment1, commment2 etc.
 
 #### Events
-* eventsTrigger
+* eventsTrigger - Allows to reference trigger events, which are responsible for detecting on pointer enter and on pointer exit. This then is used for marking when pointer is over UI.
 * overlayLayers
 * categories
 
@@ -77,7 +77,7 @@ WIP
 | Prefab Components \ Prefabs Elements | canvas | panel | eventsTrigger | panelVerticalLayout | panelHorizontalLayout | panelGridLayout | scrollView | scrollViewContent | header | info | padding | spaceFiller | simpleButton | buttonIcon | buttonToggleGroup | buttonToggle | slider | inputField | text | dropDown |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **comment(x)** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **eventsTrigger** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| **eventsTrigger** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
 | **overlayLayers** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **categories** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **verticalLayoutGroup** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
