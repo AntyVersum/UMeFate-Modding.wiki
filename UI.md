@@ -47,9 +47,10 @@
 * categories - Custom categories, which can be controlled by lua. Mainly dedicated to be used on panels prefabs. But can be used on other type of prefabs as well, if needed.
 
 #### Layout Groups
-* verticalLayoutGroup
-* horizontalLayoutGroup
-* gridLayoutGroup
+- If one of following components are used on panel element prefab, this component will be added to the element. Do not mix with other layouts types. Only one layout type can exists on a given panel element prefabs.
+* verticalLayoutGroup - Allows to override defualt settings of panelVerticalLayout element prefab. 
+* horizontalLayoutGroup - Allows to override defualt settings of panelHorizontalLayout element prefab. 
+* gridLayoutGroup - Allows to override defualt settings of panelGridLayoutelement prefab. 
 
 #### Display elements
 * localisation
@@ -80,9 +81,9 @@ WIP
 | **eventsTrigger** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
 | **overlayLayers** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | **categories** | x | x | **X** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| **verticalLayoutGroup** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| **horizontalLayoutGroup** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| **gridLayoutGroup** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| **verticalLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **horizontalLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **gridLayoutGroup** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | **localisation** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **displayData** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **simpleButton** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
