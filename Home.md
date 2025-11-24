@@ -1,6 +1,12 @@
 Welcome to the UMeFate-Modding wiki!
 
 
+## Contributing To UMeFate
+* [Definitions](Contributing-To-UMeFate#Definitions)
+* [Contributions Are Welcome](Contributing-To-UMeFate#contributions-are-welcome)
+* [Agreement](Contributing-To-UMeFate#agreement)
+* [Requirements To Pull Request](Contributing-To-UMeFate#requirements-to-pull-request)
+
 ## Data Structure
 * [Directory Tree](Mods-Structure#)
 > 
