@@ -79,7 +79,7 @@ WIP
 | **comment(x)** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
 | **eventsTrigger** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
 | **overlayLayers** |  | x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **categories** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| **categories** | | x | **x** | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
 | **verticalLayoutGroup** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **horizontalLayoutGroup** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | **gridLayoutGroup** | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
