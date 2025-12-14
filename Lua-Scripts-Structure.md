@@ -155,4 +155,4 @@ Such function definition allows to write code and mods in a modular fassion. It 
 `namespace.MyFunctionName = function ()`
 `end`
 
-This is more verbose appraoch than `namespace.MyFunctionName ()` and functionally is exactly the same. This is less preferable approach, than the previous one. Also, this aproach has no function name for debugging.
+This is more verbose appraoch than `namespace.MyFunctionName ()` and functionally is exactly the same. This is less preferable approach, than the previous one. Also, this aproach has no function name for debugging, as other method has. Which is less convienient.
