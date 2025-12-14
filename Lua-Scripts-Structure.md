@@ -29,5 +29,13 @@ While technically it is not neccessery for names to be exact according to the na
 
 ## Scripts Layout
 
+### _init.lua
+
+`local umefate = require("UMeFate.__Init.Lua._init");
+
+umefate.agents = umefate.agents or {};
+local namespace = umefate.agents;
+
+return namespace;`
 
 
