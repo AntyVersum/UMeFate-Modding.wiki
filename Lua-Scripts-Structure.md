@@ -131,7 +131,7 @@ LateUpdateEnd function also references another function ProcessActiveHoldState f
 For an example
 `namespace.ProcessActiveHoldState(playerId);`
 
-##Various Aproaches To Defining Funcitons##
+## Various Aproaches To Defining Funcitons ##
 
 `function MyFunctionName()`
 `end`
