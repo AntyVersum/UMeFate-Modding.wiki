@@ -1,5 +1,7 @@
 # Lua Scripts Structure
 
+Please take note, these instructions are still under active development and may change, as well as related Lua scripts. UMeFate aim to do as minimum disruption as possible in that regards. But sometimes breaking changes may occure.
+
 ## Lua Scripts Location
 
 Lua scripts should be located inside following directory path
@@ -60,3 +62,12 @@ We initialise mod namespace named *ui*. This namespace is later referenced in ot
 We initialise data storage for *UI_Generic* mod. Other lua script will access this data and will read / write respectively to and from them.
 
 Please note, that editing script at the runtime, will reset its state by UMeFate engine. Scripts *Hot Reloading* at runtime may not be properly functional. Therefore, binding edited scripts back, may throw unepxected results. So it is advised, that scripts holding data are kept sepreate from mod the mod logic, functions and are not edited at the runtime.
+
+### 100_*.lua Update Loops
+
+
+local umefate                    = require("UMeFate.__Init.Lua._init");
+local fromEngineUpdateLoopEvents = require("UMeFate._EngineIO.Lua.000_fromEngineUpdateLoopEvents");
+local fromEngineUiEvents         = require("UMeFate._EngineIO.Lua.000_fromEngineUiEvents");
+
+local namespace = umefate.ui;
