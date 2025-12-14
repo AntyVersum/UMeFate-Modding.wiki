@@ -1,6 +1,6 @@
 ## Mods Tree
 
-Mods directory contains various files and data structure.
+Mods directory contains various files and the data structure.
 
 ## Root directory
 
