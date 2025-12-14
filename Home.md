@@ -8,10 +8,14 @@ Our UMes are glad, you have arrived here. 🤗
 * [Requirements To Pull Request](Contributing-To-UMeFate#requirements-to-pull-request)
 
 ## Data Structure
-* [Directory Tree](Mods-Structure#)
+* [Mods Structure](Mods-Structure#)
 > 
 * [Root directory](Mods-Structure#root-directory)
 * [Mod Directory](Mods-Structure#mod-directory)
+
+
+## Lua Scripts
+* [Layout](Lua Scripts#)
 
 ## UI
 * [UI](UI)
