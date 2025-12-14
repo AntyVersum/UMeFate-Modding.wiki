@@ -1,9 +1,11 @@
+TODO: Replace predefined with defined. See lua scripts.
+
 # Engine - Lua Interaface
 
 Keywords and functions, which are used to communicate between Engine and Lua.
 Certain mechanics are strictly executed on the engine side. Not everything happens on the Lua. Hence there is required an interface, to send data between two domains.
 
-## Predefined Keywords To Engine
+## Defined Keywords To Engine
 
 - Sent from Lua to Engine, to set respective value.
 
