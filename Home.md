@@ -14,7 +14,7 @@ Our UMes are glad, you have arrived here. 🤗
 * [Mod Directory](Mods-Structure#mod-directory)
 
 ## Lua Scripts Structure
-* [Layout](Lua-Scripts-Structure#)
+* [Layout](Lua-Scripts-Structure#layout)
 
 ## UI
 * [UI](UI)
