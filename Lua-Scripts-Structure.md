@@ -144,8 +144,9 @@ As the result, such functions pollutes the global namespace and it is prone to c
 `local function MyFunctionName()`
 `end`
 
-This aproach allows to define function, which is strictly accessible in a given script, that this function has been defined. 
-It prevents poluting global namespace. This aproach can be used, if knowing, this function never need to be called from other Lua scripts.
+Localising data and functions are faster way to acess its data, than acessing global data (using lookup).
+This aproach allows to define function, which is strictly accessible in a given script that this function has been defined. 
+It prevents polluting global namespace. This aproach can be used, if knowing this function never need to be called from other Lua scripts.
 
 `function namespace.MyFunctionName ()`
 `end`
