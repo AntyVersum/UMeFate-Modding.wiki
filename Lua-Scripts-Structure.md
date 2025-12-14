@@ -107,7 +107,7 @@ We subscribe mod evente functions to the engine events. For an example `UpdateEv
 
 Please note, that editing script at the runtime, will reset its state by UMeFate engine. Scripts *Hot Reloading* at runtime may not be properly functional. Therefore, binding edited scripts back, may throw unepxected results. So it is advised, that scripts holding data are kept sepreate from mod the mod logic, functions and are not edited at the runtime.
 
-## 200_*lua Events And Functions
+### 200_*lua Events And Functions
 
 `local umefate = require("UMeFate.__Init.Lua._init");`
 `local pointerEvents = require("UMeFate.UI_Generic.Lua.200_pointerEvents");`
