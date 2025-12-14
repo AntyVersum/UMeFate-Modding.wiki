@@ -136,8 +136,23 @@ For an example
 `function MyFunctionName()`
 `end`
 
-`namespace.MyFunctionName = function ()`
+Avoid using this form of definign and calling functions.
+Such functions are accessible globaly, like `print()` function and can be called in every script. 
+As the result, such functions pollutes the global namespace and it is prone to conflict with other functions. And even mods.
+
+
+`local function MyFunctionName()`
 `end`
+
+This aproach allows to define function, which is strictly accessible in a given script, that this function has been defined. 
+It prevents poluting global namespace. This aproach can be used, if knowing, this function never need to be called from other Lua scripts.
 
 `function namespace.MyFunctionName ()`
 `end`
+
+Such function definition allows to write code and mods in a modular fassion. It is a clean approach to define funtions.
+
+`namespace.MyFunctionName = function ()`
+`end`
+
+This is more verbose appraoch than `namespace.MyFunctionName ()` and functionally is exactly the same. This is less preferable approach, than the previous one. Also, this aproach has no function name for debugging.
