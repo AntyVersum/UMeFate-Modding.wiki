@@ -31,11 +31,32 @@ While technically it is not neccessery for names to be exact according to the na
 
 ### _init.lua
 
-`local umefate = require("UMeFate.__Init.Lua._init");
+`local umefate = require("UMeFate.__Init.Lua._init");`
 
-umefate.agents = umefate.agents or {};
-local namespace = umefate.agents;
+`umefate.ui = umefate.ui or {};`
+`local namespace = umefate.ui;`
 
-return namespace;`
+`return namespace;`
+
+We initialise mod namespace named *ui*. This namespace is later referenced in other scripts and specially the one, which are referencing *ui* mod.
 
 
+### 000_dataStore.lua
+
+`local ui = require("UMeFate.UI_Generic.Lua._init");`
+
+`ui.dataStore = {};`
+
+`ui.dataStore = ui.dataStore or {};`
+
+`-- This is set in engine and read in lua.`
+`local namespace = ui.dataStore;`
+    
+    `-- This event state must be cleared every frame.`
+    `namespace.setEventsMap = {}; -- key = (int)eventId, value = (int)eventIndex`
+
+`return namespace;`
+
+We initialise data storage for *UI_Generic* mod. Other lua script will access this data and will read / write respectively to and from them.
+
+Please note, that editing script at the runtime, will reset its state by UMeFate engine. Scripts *Hot Reloading* at runtime may not be properly functional. Therefore, binding edited scripts back, may throw unepxected results. So it is advised, that scripts holding data are kept sepreate from mod the mod logic, functions and are not edited at the runtime.
