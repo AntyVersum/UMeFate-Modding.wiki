@@ -65,9 +65,42 @@ Please note, that editing script at the runtime, will reset its state by UMeFate
 
 ### 100_*.lua Update Loops
 
+`-- This script allows for seperation of other depending scripts, when hot reloading is used.`
+`-- Saving script causes hot reloading. In this script case, hot reloading will break 'table.insert' functions.`
+`-- Therefore, for functional hot reloading, depended scripts are separated as individual scripts.`
 
-local umefate                    = require("UMeFate.__Init.Lua._init");
-local fromEngineUpdateLoopEvents = require("UMeFate._EngineIO.Lua.000_fromEngineUpdateLoopEvents");
-local fromEngineUiEvents         = require("UMeFate._EngineIO.Lua.000_fromEngineUiEvents");
+`local umefate                    = require("UMeFate.__Init.Lua._init");`
+`local fromEngineUpdateLoopEvents = require("UMeFate._EngineIO.Lua.000_fromEngineUpdateLoopEvents");`
+`local uiEvents                   = require("UMeFate.UI_Generic.Lua.200_events");`
 
-local namespace = umefate.ui;
+`local namespace = umefate.ui;`
+
+    `-- Subscribe to events.`
+
+    `-- Collect and execute events from engine.`
+    `local function UpdateEveryFrame()`
+       `uiEvents.UpdateEveryFrame(); -- Call function when event ocurs.`
+    `end`
+
+    `-- Collect and execute events from engine.`
+    `local function LateUpdateBegin()`
+       `uiEvents.LateUpdateBegin(); -- Call function when event ocurs.`
+    `end`
+    
+    `-- Reset UI staes.`
+    `local function LateUpdateEnd()`
+       `uiEvents.LateUpdateEnd(); -- Call function when event ocurs.`
+    `end`
+
+    `-- Register functions to excute.`
+    `-- Must be added after function.`
+    `table.insert(fromEngineUpdateLoopEvents.updateEveryFrame, function() UpdateEveryFrame() end);`
+    `table.insert(fromEngineUpdateLoopEvents.lateUpdatesBegin, function() LateUpdateBegin() end);`
+    `table.insert(fromEngineUpdateLoopEvents.lateUpdatesEnd, function() LateUpdateEnd() end);`
+
+`return namespace;`
+
+Above is jus simple example of subscribing to events.
+We subscribe mod evente functions to the engine events. For an example `UpdateEveryFrame`. This is optional function, and not every script requires these events.
+
+Please note, that editing script at the runtime, will reset its state by UMeFate engine. Scripts *Hot Reloading* at runtime may not be properly functional. Therefore, binding edited scripts back, may throw unepxected results. So it is advised, that scripts holding data are kept sepreate from mod the mod logic, functions and are not edited at the runtime.
