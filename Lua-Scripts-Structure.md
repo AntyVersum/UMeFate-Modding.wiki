@@ -12,7 +12,7 @@ For an example
 
 Nesting directories inside Lua folder is not recommended. May not be supported.
 
-## Lua Scripts Naming
+## Lua Scripts Naming Convention
 
 For the consistency across modding, it is required that mods follow the same modding architecuture.
 
