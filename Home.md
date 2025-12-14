@@ -2,6 +2,8 @@ Welcome to the UMeFate-Modding wiki!
 Our UMes are glad, you have arrived here. 🤗
 
 ## Contributing To UMeFate
+* [Contributing UMeFate](Contributing-To-UMeFate#)
+>
 * [Definitions](Contributing-To-UMeFate#Definitions)
 * [Contributions Are Welcome](Contributing-To-UMeFate#contributions-are-welcome)
 * [Agreement](Contributing-To-UMeFate#agreement)
