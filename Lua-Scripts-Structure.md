@@ -1,6 +1,8 @@
 # Lua Scripts Structure
 
-Please take note, these instructions are still under active development and may change, as well as related Lua scripts. UMeFate aim to do as minimum disruption as possible in that regards. But sometimes breaking changes may occure.
+**Note 1:** these instructions are still under active development and may change, as well as related Lua scripts. UMeFate aim to do as minimum disruption as possible in that regards. But sometimes breaking changes may occure.
+
+**Note 2:** While lua doesn't require semicolons characters `;` at the end of the line, I decided to use it for cosistency and programming habbits with the rest engine codding. Hence please follow the same convention rules in UMeFate.
 
 ## Lua Scripts Location
 
@@ -104,3 +106,28 @@ Above is jus simple example of subscribing to events.
 We subscribe mod evente functions to the engine events. For an example `UpdateEveryFrame`. This is optional function, and not every script requires these events.
 
 Please note, that editing script at the runtime, will reset its state by UMeFate engine. Scripts *Hot Reloading* at runtime may not be properly functional. Therefore, binding edited scripts back, may throw unepxected results. So it is advised, that scripts holding data are kept sepreate from mod the mod logic, functions and are not edited at the runtime.
+
+## 200_*lua Events And Functions
+
+`local umefate = require("UMeFate.__Init.Lua._init");`
+`local pointerEvents = require("UMeFate.UI_Generic.Lua.200_pointerEvents");`
+
+`local namespace = umefate.ui;`
+
+
+    `namespace.LateUpdateEnd = function ()`
+       
+        `local playersCount = fromEngineEvents.absoluteMaxHumanPlayersCount;`
+
+        `for playerId = 0, playersCount -1 do`
+            
+            `pointerEvents.ProcessActiveHoldState(playerId);`
+        `end`
+    `end`
+
+`return namespace;`
+
+We expose event function `LateUpdateEnd` so it can be accessed and subscribed in *Update Loops* script.
+LateUpdateEnd function also references another function ProcessActiveHoldState from other script. But this could be also function from the same script, if function exits.
+For an example
+`namespace.ProcessActiveHoldState(playerId);`
