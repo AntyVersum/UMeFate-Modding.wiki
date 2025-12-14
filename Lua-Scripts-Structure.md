@@ -27,7 +27,7 @@ While technically it is not neccessery for names to be exact according to the na
 - *Update Loops* - `100_*.lua` - Set of functions allowing to subscribe to execution loops. These update loops are typically triggered by an engine. Some scripts may example require initilaisation function call from an engine (i.e. UI). Or mods that need to watch for data every few frames. Or other events to observe.
 - *Logic* - `200_*.lua` and `***_*.lua` - Scripts that typically holds mod logic. Such scritps names should start with number 200_, or above. As long the value is below 10000, to keep alphabetical exection order.
 
-## Layout
+## Scripts Layout
 
 
 
