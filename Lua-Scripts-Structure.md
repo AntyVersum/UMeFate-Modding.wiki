@@ -114,7 +114,6 @@ Please note, that editing script at the runtime, will reset its state by UMeFate
 
 `local namespace = umefate.ui;`
 
-
     `namespace.LateUpdateEnd = function ()`
        
         `local playersCount = fromEngineEvents.absoluteMaxHumanPlayersCount;`
@@ -131,3 +130,14 @@ We expose event function `LateUpdateEnd` so it can be accessed and subscribed in
 LateUpdateEnd function also references another function ProcessActiveHoldState from other script. But this could be also function from the same script, if function exits.
 For an example
 `namespace.ProcessActiveHoldState(playerId);`
+
+##Various Aproaches To Defining Funcitons##
+
+`function MyFunctionName()`
+`end`
+
+`namespace.MyFunctionName = function ()`
+`end`
+
+`function namespace.MyFunctionName ()`
+`end`
