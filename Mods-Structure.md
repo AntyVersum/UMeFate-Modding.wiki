@@ -26,3 +26,10 @@ Each mod can optionally contain following directories: Icons, Localisation, Layo
 * Layout directory specifies the structure of the UI. Typically starts with root.json and coresponding root directory. Followed by higher level UI structure.
 * Lua directory contains mechanics and behaviours. For an example, how UI button behaves. Or how characters are spawning.
 
+## Mods Pirority
+
+Mods initialisation and execution order can be defined in `Mods/modsPriority.json` file. Any mods that are not defined in that list, will have lower priority and execution order is not guranteed. However, certain files order may be depending on the set naming convention. Relevant modding sections may have notes regarding ordering and naming convention.
+
+## Mods Disabling
+
+Specific mods can be disabled by defining them inside `Mods/modsDisabled.json` file.
